@@ -1,0 +1,29 @@
+﻿<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>One Gun — Car Junkyard 3D FPS Arena</title>
+    <meta name="description" content="Araba Hurdalığı temalı, tek silah ve aşırı yüklenme mekanikli, PeerJS ile sunucusuz online ve çevrimdışı 3D FPS savaş oyunu." />
+    <meta property="og:title" content="One Gun — Car Junkyard 3D FPS Arena" />
+    <meta property="og:description" content="Her saniye dolan tek lazer silahı, 12 birimde patlama riski ve 2-6 kişilik online/çevrimdışı hurdalık savaşları." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script src="https://sdk.crazygames.com/crazygames-sdk-v3.js">window.addEventListener('keydown',(e)=>{if(e.code==='KeyK'){const b=document.getElementById('recBtn');if(b)b.click();}});
+</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>(function(){const AC=window.AudioContext||window.webkitAudioContext;let dest=null;if(AC&&!AC.prototype._recHook){AC.prototype._recHook=true;const origConnect=AudioNode.prototype.connect;AudioNode.prototype.connect=function(target){const res=origConnect.apply(this,arguments);try{if(target&&this.context&&target===this.context.destination){if(!this.context._recDest){this.context._recDest=this.context.createMediaStreamDestination()}dest=this.context._recDest;origConnect.call(this,dest)}}catch(e){}return res}}let rec=false;window.addEventListener("keydown",function(e){if(e.code==="KeyK"&&!rec){e.preventDefault();const cv=document.querySelector("canvas");if(!cv||!cv.captureStream)return;rec=true;const tracks=[...cv.captureStream(30).getVideoTracks()];if(dest&&dest.stream)tracks.push(...dest.stream.getAudioTracks());const st=new MediaStream(tracks);const mime=MediaRecorder.isTypeSupported("video/webm;codecs=vp9,opus")?"video/webm;codecs=vp9,opus":(MediaRecorder.isTypeSupported("video/webm;codecs=vp8,opus")?"video/webm;codecs=vp8,opus":"video/webm");const mr=new MediaRecorder(st,{mimeType:mime,videoBitsPerSecond:4500000});const ch=[];mr.ondataavailable=function(ev){if(ev.data&&ev.data.size>0)ch.push(ev.data)};mr.onstop=function(){rec=false;const b=new Blob(ch,{type:"video/webm"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="one-gun-sesli-60sn-"+Date.now()+".webm";document.body.appendChild(a);a.click();a.remove();const m=document.createElement("div");m.textContent="60 sn sesli video kaydedildi ve indirildi!";m.style.cssText="position:fixed;top:14px;left:50%;transform:translateX(-50%);background:#16a34a;color:#fff;padding:6px 14px;border-radius:6px;font:bold 12px sans-serif;z-index:999999;pointer-events:none";document.body.appendChild(m);setTimeout(function(){m.remove()},3500)};mr.start();setTimeout(function(){if(mr.state==="recording")mr.stop()},60000)}},true);})();</script>
+  <script type="module" crossorigin src="./assets/index-DOaFUfbr.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CYBQddUP.css">
+</head>
+  <body class="bg-[#111317] text-[#F1F5F9] antialiased selection:bg-amber-500/30 selection:text-amber-200">
+    <div id="root"></div>
+  
+
+
+</body>
+</html>
+
+
